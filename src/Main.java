@@ -9,7 +9,7 @@ public class Main {
         Hospital hospital = new Hospital();
 
         // Тестовые данные
-        Doctor doc1 = new Doctor("Dr. Ivanov");
+        Doctor doc1 = new Doctor("Doctor Ivanov MD");
         Doctor doc2 = new Doctor("Doctor Smirnova");
         Patient pat1 = new Patient("Patient Petrov", "Flu");
         Patient pat2 = new Patient("Patient Sidorov", "Flu");
